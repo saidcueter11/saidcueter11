@@ -6,7 +6,7 @@
 
 ## 🚀 About Me  
 - 🎨 Specialized in **React, Astro, and modern front-end ecosystems**  
-- 🛠️ Skilled in **TypeScript, TailwindCSS, and state management**  
+- 🛠️ Skilled in **TypeScript, TailwindCSS, GraphQL, and Apollo Client**  
 - 🌱 Currently exploring **performance optimization** and **serverless functions**  
 - 🤝 Open to collaborating on exciting projects  
 
@@ -14,18 +14,14 @@
 
 ## 🛠️ Tech Stack  
 - **Languages:** JavaScript (ES6+), TypeScript  
-- **Frameworks & Libraries:** React, Astro, Next.js, Preact  
+- **Frameworks & Libraries:** React, Astro, Next.js, Preact, Redux  
 - **Styling:** TailwindCSS, CSS Modules, Styled Components  
+- **Data & APIs:** GraphQL, Apollo Client, REST APIs  
 - **Tools:** Git, Netlify, Vercel, Figma  
 
 ---
 
-## 📊 GitHub Stats  
-![Said's GitHub stats](https://github-readme-stats.vercel.app/api?username=saidcueter11&show_icons=true&theme=slateorange)  
-
----
-
 ## 🌍 Connect with Me  
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-link/)  
-- 🌐 [Portfolio](https://your-portfolio-link.com)  
+- 💼 [LinkedIn]([https://www.linkedin.com/in/your-link/](https://www.linkedin.com/in/said-cueter-091138191/))  
+- 🌐 [Portfolio](https://www.scueter.com)  
 - 📧 saidcueter11@gmail.com  
