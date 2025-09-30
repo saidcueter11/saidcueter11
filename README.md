@@ -22,6 +22,6 @@
 ---
 
 ## 🌍 Connect with Me  
-- 💼 [LinkedIn]([https://www.linkedin.com/in/your-link/](https://www.linkedin.com/in/said-cueter-091138191/))  
+- 💼 [LinkedIn](https://www.linkedin.com/in/your-link/](https://www.linkedin.com/in/said-cueter-091138191/))  
 - 🌐 [Portfolio](https://www.scueter.com)  
 - 📧 saidcueter11@gmail.com  
