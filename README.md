@@ -16,7 +16,7 @@
 - **Languages:** JavaScript (ES6+), TypeScript  
 - **Frameworks & Libraries:** React, Astro, Next.js, Preact, Redux  
 - **Styling:** TailwindCSS, CSS Modules, Styled Components  
-- **Data & APIs:** GraphQL, Apollo Client, REST APIs  
+- **Data & APIs:** GraphQL, Apollo Client, REST APIs, Supabase, Firebase  
 - **Tools:** Git, Netlify, Vercel, Figma  
 
 ---
